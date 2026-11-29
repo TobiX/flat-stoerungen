@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "id": 6945855,
+    "operatorId": 132,
+    "type": 1,
+    "origin": 5,
+    "dateStart": "11/29/2026 22:04:38",
+    "dateEnd": null,
+    "lastUpdate": "11/29/2026 22:41:00",
+    "postalCode": "57319",
+    "city": "Bad Berleburg",
+    "district": null,
+    "street": null,
+    "radius": null,
+    "coordinates": "8.349127992397552,51.0175565",
+    "liveInfo": null,
+    "isFixed": false,
+    "operatorName": "Westnetz GmbH"
+  }
+]
