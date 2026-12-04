@@ -70,5 +70,23 @@
     "liveInfo": "",
     "isFixed": false,
     "operatorName": "LSW Netz GmbH & Co. KG"
+  },
+  {
+    "id": 6950012,
+    "operatorId": 186,
+    "type": 2,
+    "origin": 2,
+    "dateStart": "12/04/2026 08:30:00",
+    "dateEnd": "12/04/2026 13:30:00",
+    "lastUpdate": "12/04/2026 06:48:10",
+    "postalCode": "38444",
+    "city": "Wolfsburg",
+    "district": null,
+    "street": "Am Stemmelteich 1",
+    "radius": 500,
+    "coordinates": "10.77778,52.40425",
+    "liveInfo": "",
+    "isFixed": false,
+    "operatorName": "LSW Netz GmbH & Co. KG"
   }
 ]
