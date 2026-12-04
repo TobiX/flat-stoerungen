@@ -18,24 +18,6 @@
     "operatorName": "Stadtwerke Velbert GmbH"
   },
   {
-    "id": 6947631,
-    "operatorId": 220,
-    "type": 2,
-    "origin": 2,
-    "dateStart": "12/03/2026 10:00:00",
-    "dateEnd": "12/03/2026 12:00:00",
-    "lastUpdate": "12/01/2026 10:42:54",
-    "postalCode": "33790",
-    "city": "Halle (Westf.)",
-    "district": null,
-    "street": "Bielefelder Straße 48",
-    "radius": 250,
-    "coordinates": "8.370658,52.055065",
-    "liveInfo": "",
-    "isFixed": false,
-    "operatorName": "T.W.O. Technische Werke Osning GmbH"
-  },
-  {
     "id": 6947831,
     "operatorId": 3311,
     "type": 2,
@@ -52,24 +34,6 @@
     "liveInfo": "",
     "isFixed": false,
     "operatorName": "Wasserwerk Gifhorn GmbH & Co. KG"
-  },
-  {
-    "id": 6949529,
-    "operatorId": 132,
-    "type": 1,
-    "origin": 5,
-    "dateStart": "12/03/2026 10:34:22",
-    "dateEnd": null,
-    "lastUpdate": "12/03/2026 21:01:04",
-    "postalCode": "50171",
-    "city": "Kerpen",
-    "district": null,
-    "street": null,
-    "radius": null,
-    "coordinates": "6.697718709500835,50.867226",
-    "liveInfo": null,
-    "isFixed": true,
-    "operatorName": "Westnetz GmbH"
   },
   {
     "id": 6949744,
@@ -132,7 +96,7 @@
     "origin": 5,
     "dateStart": "12/03/2026 20:54:51",
     "dateEnd": null,
-    "lastUpdate": "12/04/2026 08:41:08",
+    "lastUpdate": "12/04/2026 17:51:03",
     "postalCode": "50171",
     "city": "Kerpen",
     "district": null,
