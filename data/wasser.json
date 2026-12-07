@@ -34,23 +34,5 @@
     "liveInfo": "",
     "isFixed": false,
     "operatorName": "RWW Rheinisch-Westfälische Wasserwerksgesellschaft mbH"
-  },
-  {
-    "id": 6950772,
-    "operatorId": 132,
-    "type": 1,
-    "origin": 5,
-    "dateStart": "12/05/2026 21:53:13",
-    "dateEnd": null,
-    "lastUpdate": "12/05/2026 23:11:03",
-    "postalCode": "50171",
-    "city": "Kerpen",
-    "district": null,
-    "street": null,
-    "radius": null,
-    "coordinates": "6.624791236036371,50.849581",
-    "liveInfo": null,
-    "isFixed": false,
-    "operatorName": "Westnetz GmbH"
   }
 ]
