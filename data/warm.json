@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": 6957028,
+    "operatorId": 152,
+    "type": 1,
+    "origin": 3,
+    "dateStart": "12/12/2026 08:30:17",
+    "dateEnd": "12/12/2026 10:05:00",
+    "lastUpdate": "12/12/2026 08:33:16",
+    "postalCode": "24937",
+    "city": "Flensburg",
+    "district": null,
+    "street": null,
+    "radius": null,
+    "coordinates": "9.454787845265784,54.78413743129977",
+    "liveInfo": null,
+    "isFixed": false,
+    "operatorName": "Stadtwerke Flensburg GmbH"
+  },
+  {
+    "id": 6957029,
+    "operatorId": 152,
+    "type": 1,
+    "origin": 3,
+    "dateStart": "12/12/2026 08:33:16",
+    "dateEnd": "12/12/2026 10:05:00",
+    "lastUpdate": "12/12/2026 08:33:16",
+    "postalCode": "24939",
+    "city": "Flensburg",
+    "district": null,
+    "street": null,
+    "radius": null,
+    "coordinates": "9.409711400000003,54.80281634543465",
+    "liveInfo": null,
+    "isFixed": false,
+    "operatorName": "Stadtwerke Flensburg GmbH"
+  }
+]
