@@ -24,7 +24,7 @@
     "origin": 5,
     "dateStart": "12/12/2026 23:43:00",
     "dateEnd": null,
-    "lastUpdate": "12/13/2026 00:41:10",
+    "lastUpdate": "12/13/2026 11:21:11",
     "postalCode": "59469",
     "city": "Ense",
     "district": null,
@@ -32,7 +32,7 @@
     "radius": null,
     "coordinates": "7.968489243926188,51.4840385",
     "liveInfo": null,
-    "isFixed": false,
+    "isFixed": true,
     "operatorName": "Westnetz GmbH"
   }
 ]
