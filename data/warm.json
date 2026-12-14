@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "id": 6958354,
+    "operatorId": 186,
+    "type": 2,
+    "origin": 2,
+    "dateStart": "12/16/2026 09:00:00",
+    "dateEnd": "12/16/2026 13:50:00",
+    "lastUpdate": "12/14/2026 11:51:57",
+    "postalCode": "38448",
+    "city": "Wolfsburg",
+    "district": null,
+    "street": "Vor dem Bruche 6",
+    "radius": 500,
+    "coordinates": "10.845059,52.447388",
+    "liveInfo": "",
+    "isFixed": false,
+    "operatorName": "LSW Netz GmbH & Co. KG"
+  }
+]
