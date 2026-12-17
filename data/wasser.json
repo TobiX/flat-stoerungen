@@ -1,41 +1,5 @@
 [
   {
-    "id": 6958448,
-    "operatorId": 259,
-    "type": 2,
-    "origin": 2,
-    "dateStart": "12/16/2026 08:30:00",
-    "dateEnd": "12/16/2026 12:30:00",
-    "lastUpdate": "12/14/2026 14:34:46",
-    "postalCode": "37444",
-    "city": "Braunlage",
-    "district": null,
-    "street": "Hubertusstraße ",
-    "radius": 500,
-    "coordinates": "10.6697645,51.66166",
-    "liveInfo": "",
-    "isFixed": false,
-    "operatorName": "Harz Energie Netz GmbH"
-  },
-  {
-    "id": 6960029,
-    "operatorId": 132,
-    "type": 1,
-    "origin": 5,
-    "dateStart": "12/16/2026 10:20:08",
-    "dateEnd": null,
-    "lastUpdate": "12/16/2026 13:21:26",
-    "postalCode": "50169",
-    "city": "Kerpen",
-    "district": null,
-    "street": null,
-    "radius": null,
-    "coordinates": "6.710091736546669,50.9160185",
-    "liveInfo": null,
-    "isFixed": false,
-    "operatorName": "Westnetz GmbH"
-  },
-  {
     "id": 6960147,
     "operatorId": 373,
     "type": 1,
@@ -178,5 +142,23 @@
     "liveInfo": null,
     "isFixed": false,
     "operatorName": "RWW Rheinisch-Westfälische Wasserwerksgesellschaft mbH"
+  },
+  {
+    "id": 6960864,
+    "operatorId": 132,
+    "type": 1,
+    "origin": 5,
+    "dateStart": "12/17/2026 13:04:36",
+    "dateEnd": null,
+    "lastUpdate": "12/17/2026 13:31:26",
+    "postalCode": "50169",
+    "city": "Kerpen",
+    "district": null,
+    "street": null,
+    "radius": null,
+    "coordinates": "6.757498221908454,50.852207",
+    "liveInfo": null,
+    "isFixed": false,
+    "operatorName": "Westnetz GmbH"
   }
 ]
