@@ -1,41 +1,5 @@
 [
   {
-    "id": 6960726,
-    "operatorId": 132,
-    "type": 1,
-    "origin": 5,
-    "dateStart": "12/17/2026 09:12:05",
-    "dateEnd": null,
-    "lastUpdate": "12/17/2026 13:31:26",
-    "postalCode": "50170",
-    "city": "Kerpen",
-    "district": null,
-    "street": null,
-    "radius": null,
-    "coordinates": "6.658006236268324,50.9230765",
-    "liveInfo": null,
-    "isFixed": true,
-    "operatorName": "Westnetz GmbH"
-  },
-  {
-    "id": 6960727,
-    "operatorId": 132,
-    "type": 1,
-    "origin": 5,
-    "dateStart": "12/17/2026 09:12:05",
-    "dateEnd": null,
-    "lastUpdate": "12/17/2026 13:31:26",
-    "postalCode": "50127",
-    "city": "Bergheim",
-    "district": null,
-    "street": null,
-    "radius": null,
-    "coordinates": "6.658006236268324,50.9230765",
-    "liveInfo": null,
-    "isFixed": true,
-    "operatorName": "Westnetz GmbH"
-  },
-  {
     "id": 6960868,
     "operatorId": 132,
     "type": 1,
@@ -69,6 +33,24 @@
     "coordinates": "7.229898478756958,52.5834885",
     "liveInfo": null,
     "isFixed": true,
+    "operatorName": "Westnetz GmbH"
+  },
+  {
+    "id": 6961642,
+    "operatorId": 132,
+    "type": 1,
+    "origin": 5,
+    "dateStart": "12/18/2026 11:40:18",
+    "dateEnd": null,
+    "lastUpdate": "12/18/2026 12:01:29",
+    "postalCode": "55437",
+    "city": "Ober-Hilbersheim",
+    "district": null,
+    "street": null,
+    "radius": null,
+    "coordinates": "8.038669488876529,49.906947",
+    "liveInfo": null,
+    "isFixed": false,
     "operatorName": "Westnetz GmbH"
   }
 ]
