@@ -1,23 +1,5 @@
 [
   {
-    "id": 6961048,
-    "operatorId": 132,
-    "type": 1,
-    "origin": 5,
-    "dateStart": "12/17/2026 21:43:53",
-    "dateEnd": null,
-    "lastUpdate": "12/18/2026 03:31:24",
-    "postalCode": "49744",
-    "city": "Geeste",
-    "district": null,
-    "street": null,
-    "radius": null,
-    "coordinates": "7.229898478756958,52.5834885",
-    "liveInfo": null,
-    "isFixed": true,
-    "operatorName": "Westnetz GmbH"
-  },
-  {
     "id": 6961642,
     "operatorId": 132,
     "type": 1,
