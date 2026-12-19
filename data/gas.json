@@ -1,41 +1,5 @@
 [
   {
-    "id": 6961642,
-    "operatorId": 132,
-    "type": 1,
-    "origin": 5,
-    "dateStart": "12/18/2026 11:40:18",
-    "dateEnd": null,
-    "lastUpdate": "12/18/2026 13:51:29",
-    "postalCode": "55437",
-    "city": "Ober-Hilbersheim",
-    "district": null,
-    "street": null,
-    "radius": null,
-    "coordinates": "8.038669488876529,49.906947",
-    "liveInfo": null,
-    "isFixed": true,
-    "operatorName": "Westnetz GmbH"
-  },
-  {
-    "id": 6961663,
-    "operatorId": 132,
-    "type": 1,
-    "origin": 5,
-    "dateStart": "12/18/2026 13:12:23",
-    "dateEnd": null,
-    "lastUpdate": "12/18/2026 13:41:29",
-    "postalCode": "33449",
-    "city": "Langenberg",
-    "district": null,
-    "street": null,
-    "radius": null,
-    "coordinates": "8.323442249661973,51.761656",
-    "liveInfo": null,
-    "isFixed": true,
-    "operatorName": "Westnetz GmbH"
-  },
-  {
     "id": 6961692,
     "operatorId": 132,
     "type": 1,
@@ -69,6 +33,24 @@
     "coordinates": "7.231325739517626,51.588503",
     "liveInfo": null,
     "isFixed": true,
+    "operatorName": "Westnetz GmbH"
+  },
+  {
+    "id": 6961989,
+    "operatorId": 132,
+    "type": 1,
+    "origin": 5,
+    "dateStart": "12/19/2026 16:16:12",
+    "dateEnd": null,
+    "lastUpdate": "12/19/2026 17:11:29",
+    "postalCode": "48480",
+    "city": "Schapen",
+    "district": null,
+    "street": null,
+    "radius": null,
+    "coordinates": "7.550222741326531,52.4018025",
+    "liveInfo": null,
+    "isFixed": false,
     "operatorName": "Westnetz GmbH"
   }
 ]
