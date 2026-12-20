@@ -3024,24 +3024,6 @@
     "operatorName": "Syna GmbH"
   },
   {
-    "id": 6858855,
-    "operatorId": 4007,
-    "type": 10,
-    "origin": 10,
-    "dateStart": "10/25/2026 00:05:24",
-    "dateEnd": "11/25/2026 00:05:24",
-    "lastUpdate": "10/25/2026 00:05:25",
-    "postalCode": "56235",
-    "city": "Ransbach-Baumbach",
-    "district": "Westerwaldkreis",
-    "street": "In der Speidt",
-    "radius": null,
-    "coordinates": "7.729348,50.471749",
-    "liveInfo": "",
-    "isFixed": false,
-    "operatorName": "Verbandsgemeinde Ransbach-Baumbach"
-  },
-  {
     "id": 6860590,
     "operatorId": 3455,
     "type": 10,
@@ -49534,5 +49516,23 @@
     "liveInfo": "",
     "isFixed": false,
     "operatorName": "Westnetz GmbH"
+  },
+  {
+    "id": 6962154,
+    "operatorId": 222,
+    "type": 10,
+    "origin": 10,
+    "dateStart": "12/20/2026 01:39:54",
+    "dateEnd": "01/20/2027 01:39:54",
+    "lastUpdate": "12/20/2026 01:39:55",
+    "postalCode": "33689",
+    "city": "Bielefeld",
+    "district": "Kreisfreie Stadt Bielefeld",
+    "street": "Unstrutweg",
+    "radius": null,
+    "coordinates": "8.591586,51.949197",
+    "liveInfo": "",
+    "isFixed": false,
+    "operatorName": "Bielefelder Netz GmbH"
   }
 ]
