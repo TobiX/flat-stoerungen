@@ -1,23 +1,5 @@
 [
   {
-    "id": 6962033,
-    "operatorId": 132,
-    "type": 1,
-    "origin": 5,
-    "dateStart": "12/19/2026 20:29:34",
-    "dateEnd": null,
-    "lastUpdate": "12/20/2026 08:21:29",
-    "postalCode": "49832",
-    "city": "Thuine",
-    "district": null,
-    "street": null,
-    "radius": null,
-    "coordinates": "7.485845481818181,52.498061",
-    "liveInfo": null,
-    "isFixed": true,
-    "operatorName": "Westnetz GmbH"
-  },
-  {
     "id": 6962202,
     "operatorId": 132,
     "type": 1,
