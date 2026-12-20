@@ -1,23 +1,5 @@
 [
   {
-    "id": 6961989,
-    "operatorId": 132,
-    "type": 1,
-    "origin": 5,
-    "dateStart": "12/19/2026 16:16:12",
-    "dateEnd": null,
-    "lastUpdate": "12/19/2026 20:01:29",
-    "postalCode": "48480",
-    "city": "Schapen",
-    "district": null,
-    "street": null,
-    "radius": null,
-    "coordinates": "7.550222741326531,52.4018025",
-    "liveInfo": null,
-    "isFixed": true,
-    "operatorName": "Westnetz GmbH"
-  },
-  {
     "id": 6962033,
     "operatorId": 132,
     "type": 1,
