@@ -52,5 +52,23 @@
     "liveInfo": null,
     "isFixed": false,
     "operatorName": "Westnetz GmbH"
+  },
+  {
+    "id": 6963159,
+    "operatorId": 337,
+    "type": 1,
+    "origin": 3,
+    "dateStart": "12/21/2026 20:15:23",
+    "dateEnd": "12/21/2026 21:50:00",
+    "lastUpdate": "12/21/2026 21:03:25",
+    "postalCode": "48703",
+    "city": "Stadtlohn",
+    "district": null,
+    "street": null,
+    "radius": null,
+    "coordinates": "6.932781323395105,51.99810255960844",
+    "liveInfo": null,
+    "isFixed": false,
+    "operatorName": "LokalWerke GmbH"
   }
 ]
