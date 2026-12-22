@@ -1,20 +1,38 @@
 [
   {
-    "id": 6962747,
+    "id": 6963498,
     "operatorId": 132,
     "type": 1,
     "origin": 5,
-    "dateStart": "12/21/2026 14:51:32",
+    "dateStart": "12/22/2026 14:04:45",
     "dateEnd": null,
-    "lastUpdate": "12/21/2026 16:22:19",
+    "lastUpdate": "12/22/2026 17:51:36",
     "postalCode": "50171",
     "city": "Kerpen",
     "district": null,
     "street": null,
     "radius": null,
-    "coordinates": "6.624791236036371,50.849581",
+    "coordinates": "6.697718709500835,50.867226",
     "liveInfo": null,
-    "isFixed": false,
+    "isFixed": true,
+    "operatorName": "Westnetz GmbH"
+  },
+  {
+    "id": 6963522,
+    "operatorId": 132,
+    "type": 1,
+    "origin": 5,
+    "dateStart": "12/22/2026 17:44:49",
+    "dateEnd": null,
+    "lastUpdate": "12/22/2026 20:01:36",
+    "postalCode": "45661",
+    "city": "Recklinghausen",
+    "district": null,
+    "street": null,
+    "radius": null,
+    "coordinates": "7.1798384879754575,51.563445",
+    "liveInfo": null,
+    "isFixed": true,
     "operatorName": "Westnetz GmbH"
   }
 ]
