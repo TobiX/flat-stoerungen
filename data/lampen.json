@@ -15804,24 +15804,6 @@
     "operatorName": "Syna GmbH"
   },
   {
-    "id": 6941201,
-    "operatorId": 132,
-    "type": 10,
-    "origin": 10,
-    "dateStart": "11/23/2026 23:10:39",
-    "dateEnd": "12/23/2026 23:10:39",
-    "lastUpdate": "11/23/2026 23:10:39",
-    "postalCode": "54636",
-    "city": "Schleid",
-    "district": "Schleid",
-    "street": "Ulsbachstr.",
-    "radius": null,
-    "coordinates": "6.48666193;50.06053119",
-    "liveInfo": "",
-    "isFixed": false,
-    "operatorName": "Westnetz GmbH"
-  },
-  {
     "id": 6941584,
     "operatorId": 2238,
     "type": 10,
@@ -51118,5 +51100,23 @@
     "liveInfo": "",
     "isFixed": false,
     "operatorName": "Stadtwerke EVB Huntetal Netz GmbH"
+  },
+  {
+    "id": 6963291,
+    "operatorId": 3974,
+    "type": 10,
+    "origin": 10,
+    "dateStart": "12/22/2026 04:46:34",
+    "dateEnd": "01/22/2027 04:46:34",
+    "lastUpdate": "12/22/2026 04:46:35",
+    "postalCode": "30890",
+    "city": "Barsinghausen",
+    "district": "Hannover",
+    "street": "Umläufer",
+    "radius": null,
+    "coordinates": "9.486513,52.292676",
+    "liveInfo": "",
+    "isFixed": false,
+    "operatorName": "Stadt Barsinghausen"
   }
 ]
