@@ -1,23 +1,5 @@
 [
   {
-    "id": 6963290,
-    "operatorId": 259,
-    "type": 1,
-    "origin": 3,
-    "dateStart": "12/22/2026 01:39:09",
-    "dateEnd": "12/22/2026 04:40:00",
-    "lastUpdate": "12/22/2026 02:24:09",
-    "postalCode": "37431",
-    "city": "Bad Lauterberg im Harz",
-    "district": null,
-    "street": null,
-    "radius": null,
-    "coordinates": "10.439499191530915,51.621107018306176",
-    "liveInfo": null,
-    "isFixed": false,
-    "operatorName": "Harz Energie Netz GmbH"
-  },
-  {
     "id": 6963500,
     "operatorId": 132,
     "type": 1,
@@ -42,7 +24,7 @@
     "origin": 5,
     "dateStart": "12/22/2026 18:21:24",
     "dateEnd": null,
-    "lastUpdate": "12/23/2026 01:11:36",
+    "lastUpdate": "12/23/2026 08:01:35",
     "postalCode": "50170",
     "city": "Kerpen",
     "district": null,
