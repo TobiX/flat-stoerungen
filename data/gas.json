@@ -34,5 +34,23 @@
     "liveInfo": null,
     "isFixed": true,
     "operatorName": "Westnetz GmbH"
+  },
+  {
+    "id": 6963952,
+    "operatorId": 132,
+    "type": 1,
+    "origin": 5,
+    "dateStart": "12/23/2026 13:45:10",
+    "dateEnd": null,
+    "lastUpdate": "12/23/2026 14:51:44",
+    "postalCode": "59821",
+    "city": "Arnsberg",
+    "district": null,
+    "street": null,
+    "radius": null,
+    "coordinates": "8.07516023963209,51.3878515",
+    "liveInfo": null,
+    "isFixed": true,
+    "operatorName": "Westnetz GmbH"
   }
 ]
