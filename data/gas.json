@@ -1,23 +1,5 @@
 [
   {
-    "id": 6964002,
-    "operatorId": 132,
-    "type": 1,
-    "origin": 5,
-    "dateStart": "12/23/2026 16:55:49",
-    "dateEnd": null,
-    "lastUpdate": "12/23/2026 22:01:44",
-    "postalCode": "59872",
-    "city": "Meschede",
-    "district": null,
-    "street": null,
-    "radius": null,
-    "coordinates": "8.336751995724518,51.365353",
-    "liveInfo": null,
-    "isFixed": true,
-    "operatorName": "Westnetz GmbH"
-  },
-  {
     "id": 6964050,
     "operatorId": 132,
     "type": 1,
