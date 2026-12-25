@@ -49300,5 +49300,41 @@
     "liveInfo": "",
     "isFixed": false,
     "operatorName": "Syna GmbH"
+  },
+  {
+    "id": 6964428,
+    "operatorId": 237,
+    "type": 10,
+    "origin": 10,
+    "dateStart": "12/24/2026 23:04:33",
+    "dateEnd": "01/24/2027 23:04:33",
+    "lastUpdate": "12/24/2026 23:04:33",
+    "postalCode": "65760",
+    "city": "Eschborn",
+    "district": "",
+    "street": "",
+    "radius": null,
+    "coordinates": "8.577889;50.144771",
+    "liveInfo": "",
+    "isFixed": false,
+    "operatorName": "Syna GmbH"
+  },
+  {
+    "id": 6964431,
+    "operatorId": null,
+    "type": 10,
+    "origin": 10,
+    "dateStart": "12/25/2026 00:24:35",
+    "dateEnd": "01/25/2027 00:24:35",
+    "lastUpdate": "12/25/2026 00:24:36",
+    "postalCode": "75385",
+    "city": "Neubulach",
+    "district": "Calw",
+    "street": "Buhlerstraße",
+    "radius": null,
+    "coordinates": "8.632352,48.641068",
+    "liveInfo": "",
+    "isFixed": false,
+    "operatorName": null
   }
 ]
