@@ -6,7 +6,7 @@
     "origin": 5,
     "dateStart": "12/24/2026 15:54:44",
     "dateEnd": null,
-    "lastUpdate": "12/24/2026 16:01:45",
+    "lastUpdate": "12/25/2026 11:11:46",
     "postalCode": "33397",
     "city": "Rietberg",
     "district": null,
@@ -14,7 +14,7 @@
     "radius": null,
     "coordinates": "8.406330492952524,51.754014",
     "liveInfo": null,
-    "isFixed": false,
+    "isFixed": true,
     "operatorName": "Westnetz GmbH"
   }
 ]
