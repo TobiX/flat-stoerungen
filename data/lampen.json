@@ -50632,5 +50632,23 @@
     "liveInfo": "",
     "isFixed": false,
     "operatorName": null
+  },
+  {
+    "id": 6965131,
+    "operatorId": null,
+    "type": 10,
+    "origin": 10,
+    "dateStart": "12/27/2026 02:27:55",
+    "dateEnd": "01/27/2027 02:27:55",
+    "lastUpdate": "12/27/2026 02:27:55",
+    "postalCode": "15907",
+    "city": "Lübben (Spreewald)",
+    "district": null,
+    "street": "Puschkinstraße",
+    "radius": null,
+    "coordinates": "13.89053,51.937874",
+    "liveInfo": "",
+    "isFixed": false,
+    "operatorName": null
   }
 ]
