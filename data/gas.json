@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "id": 6965604,
+    "operatorId": 132,
+    "type": 1,
+    "origin": 5,
+    "dateStart": "12/28/2026 07:56:46",
+    "dateEnd": null,
+    "lastUpdate": "12/28/2026 09:31:53",
+    "postalCode": "55595",
+    "city": "Wallhausen",
+    "district": null,
+    "street": null,
+    "radius": null,
+    "coordinates": "7.764264485722233,49.8881645",
+    "liveInfo": null,
+    "isFixed": true,
+    "operatorName": "Westnetz GmbH"
+  }
+]

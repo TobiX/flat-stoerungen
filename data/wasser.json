@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "id": 6965760,
+    "operatorId": 132,
+    "type": 1,
+    "origin": 5,
+    "dateStart": "12/28/2026 15:31:56",
+    "dateEnd": null,
+    "lastUpdate": "12/28/2026 17:11:54",
+    "postalCode": "50129",
+    "city": "Bergheim",
+    "district": null,
+    "street": null,
+    "radius": null,
+    "coordinates": "6.677338972722213,50.9801035",
+    "liveInfo": null,
+    "isFixed": false,
+    "operatorName": "Westnetz GmbH"
+  }
+]
