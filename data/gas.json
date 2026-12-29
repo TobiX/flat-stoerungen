@@ -16,5 +16,23 @@
     "liveInfo": null,
     "isFixed": true,
     "operatorName": "Westnetz GmbH"
+  },
+  {
+    "id": 6965812,
+    "operatorId": 132,
+    "type": 1,
+    "origin": 5,
+    "dateStart": "12/28/2026 21:50:56",
+    "dateEnd": null,
+    "lastUpdate": "12/28/2026 22:21:55",
+    "postalCode": "48624",
+    "city": "Schöppingen",
+    "district": null,
+    "street": null,
+    "radius": null,
+    "coordinates": "7.2267364788497215,52.090002",
+    "liveInfo": null,
+    "isFixed": false,
+    "operatorName": "Westnetz GmbH"
   }
 ]
