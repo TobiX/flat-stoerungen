@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "id": 6966324,
+    "operatorId": 373,
+    "type": 1,
+    "origin": 3,
+    "dateStart": "12/29/2026 21:27:24",
+    "dateEnd": "12/29/2026 23:00:00",
+    "lastUpdate": "12/29/2026 22:09:28",
+    "postalCode": "58452",
+    "city": "Witten",
+    "district": null,
+    "street": null,
+    "radius": null,
+    "coordinates": "7.335830495940073,51.42063374401265",
+    "liveInfo": null,
+    "isFixed": false,
+    "operatorName": "Stadtwerke Witten GmbH"
+  }
+]
