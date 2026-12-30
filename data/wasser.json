@@ -16,5 +16,23 @@
     "liveInfo": null,
     "isFixed": false,
     "operatorName": "Westnetz GmbH"
+  },
+  {
+    "id": 6966819,
+    "operatorId": 186,
+    "type": 1,
+    "origin": 2,
+    "dateStart": "12/30/2026 11:30:00",
+    "dateEnd": "12/30/2026 17:30:00",
+    "lastUpdate": "12/30/2026 11:31:41",
+    "postalCode": "38440",
+    "city": "Wolfsburg",
+    "district": null,
+    "street": "Berliner Ring 22",
+    "radius": 100,
+    "coordinates": "10.79704,52.42309",
+    "liveInfo": "",
+    "isFixed": false,
+    "operatorName": "LSW Netz GmbH & Co. KG"
   }
 ]
