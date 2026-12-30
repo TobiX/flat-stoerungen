@@ -1,23 +1,5 @@
 [
   {
-    "id": 6966205,
-    "operatorId": 132,
-    "type": 1,
-    "origin": 5,
-    "dateStart": "12/29/2026 15:48:17",
-    "dateEnd": null,
-    "lastUpdate": "12/29/2026 18:51:58",
-    "postalCode": "50181",
-    "city": "Bedburg",
-    "district": null,
-    "street": null,
-    "radius": null,
-    "coordinates": "6.550390747989422,51.001784",
-    "liveInfo": null,
-    "isFixed": false,
-    "operatorName": "Westnetz GmbH"
-  },
-  {
     "id": 6966819,
     "operatorId": 186,
     "type": 1,
@@ -34,5 +16,41 @@
     "liveInfo": "",
     "isFixed": false,
     "operatorName": "LSW Netz GmbH & Co. KG"
+  },
+  {
+    "id": 6966842,
+    "operatorId": 132,
+    "type": 1,
+    "origin": 5,
+    "dateStart": "12/30/2026 13:40:50",
+    "dateEnd": null,
+    "lastUpdate": "12/30/2026 20:21:58",
+    "postalCode": "50126",
+    "city": "Bergheim",
+    "district": null,
+    "street": null,
+    "radius": null,
+    "coordinates": "6.641603224208749,50.955113",
+    "liveInfo": null,
+    "isFixed": false,
+    "operatorName": "Westnetz GmbH"
+  },
+  {
+    "id": 6966860,
+    "operatorId": 132,
+    "type": 1,
+    "origin": 5,
+    "dateStart": "12/30/2026 15:31:55",
+    "dateEnd": null,
+    "lastUpdate": "12/30/2026 20:21:58",
+    "postalCode": "50170",
+    "city": "Kerpen",
+    "district": null,
+    "street": null,
+    "radius": null,
+    "coordinates": "6.673580472722212,50.9072055",
+    "liveInfo": null,
+    "isFixed": false,
+    "operatorName": "Westnetz GmbH"
   }
 ]
