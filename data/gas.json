@@ -1,23 +1,5 @@
 [
   {
-    "id": 6966817,
-    "operatorId": 132,
-    "type": 1,
-    "origin": 5,
-    "dateStart": "12/30/2026 11:10:35",
-    "dateEnd": null,
-    "lastUpdate": "12/30/2026 14:11:58",
-    "postalCode": "49459",
-    "city": "Lembruch",
-    "district": null,
-    "street": null,
-    "radius": null,
-    "coordinates": "8.380849492580225,52.5142095",
-    "liveInfo": null,
-    "isFixed": true,
-    "operatorName": "Westnetz GmbH"
-  },
-  {
     "id": 6966889,
     "operatorId": 132,
     "type": 1,
@@ -51,6 +33,24 @@
     "coordinates": "6.566028235708982,50.985928",
     "liveInfo": null,
     "isFixed": true,
+    "operatorName": "Westnetz GmbH"
+  },
+  {
+    "id": 6967239,
+    "operatorId": 132,
+    "type": 1,
+    "origin": 5,
+    "dateStart": "12/31/2026 15:36:07",
+    "dateEnd": null,
+    "lastUpdate": "12/31/2026 16:02:03",
+    "postalCode": "57319",
+    "city": "Bad Berleburg",
+    "district": null,
+    "street": null,
+    "radius": null,
+    "coordinates": "8.437200246708695,51.082734",
+    "liveInfo": null,
+    "isFixed": false,
     "operatorName": "Westnetz GmbH"
   }
 ]
