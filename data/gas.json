@@ -16,5 +16,23 @@
     "liveInfo": null,
     "isFixed": true,
     "operatorName": "Westnetz GmbH"
+  },
+  {
+    "id": 6967544,
+    "operatorId": 132,
+    "type": 1,
+    "origin": 5,
+    "dateStart": "01/01/2027 08:24:56",
+    "dateEnd": null,
+    "lastUpdate": "01/01/2027 09:02:05",
+    "postalCode": "59846",
+    "city": "Sundern (Sauerland)",
+    "district": null,
+    "street": null,
+    "radius": null,
+    "coordinates": "8.001228988223295,51.354885499999995",
+    "liveInfo": null,
+    "isFixed": false,
+    "operatorName": "Westnetz GmbH"
   }
 ]
