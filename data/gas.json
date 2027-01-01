@@ -6,7 +6,7 @@
     "origin": 5,
     "dateStart": "12/31/2026 15:36:07",
     "dateEnd": null,
-    "lastUpdate": "12/31/2026 16:02:03",
+    "lastUpdate": "01/01/2027 03:12:00",
     "postalCode": "57319",
     "city": "Bad Berleburg",
     "district": null,
@@ -14,7 +14,7 @@
     "radius": null,
     "coordinates": "8.437200246708695,51.082734",
     "liveInfo": null,
-    "isFixed": false,
+    "isFixed": true,
     "operatorName": "Westnetz GmbH"
   }
 ]
