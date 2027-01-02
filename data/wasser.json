@@ -34,5 +34,23 @@
     "liveInfo": null,
     "isFixed": true,
     "operatorName": "Westnetz GmbH"
+  },
+  {
+    "id": 6970318,
+    "operatorId": 1782,
+    "type": 1,
+    "origin": 5,
+    "dateStart": "01/02/2027 07:56:00",
+    "dateEnd": "01/02/2027 17:00:00",
+    "lastUpdate": "01/02/2027 09:42:51",
+    "postalCode": "95448",
+    "city": "Bayreuth",
+    "district": null,
+    "street": null,
+    "radius": 1,
+    "coordinates": "11.6157391,49.9540043",
+    "liveInfo": "Vermutliche Zeit bis Wiederversorgung: 02.01.2027 17:00\nMonteur informiert um 02.01.2027 07:56\nMonteur vor Ort seit 02.01.2027 08:36\nStandort Notwasser: Hydrant 501 bei Steinachstr. 38 ",
+    "isFixed": false,
+    "operatorName": "Stadtwerke Bayreuth Energie und Wasser GmbH"
   }
 ]
