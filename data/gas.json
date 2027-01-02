@@ -42,7 +42,7 @@
     "origin": 5,
     "dateStart": "01/01/2027 19:13:58",
     "dateEnd": null,
-    "lastUpdate": "01/01/2027 21:42:05",
+    "lastUpdate": "01/02/2027 02:52:02",
     "postalCode": "45659",
     "city": "Recklinghausen",
     "district": null,
@@ -60,7 +60,7 @@
     "origin": 5,
     "dateStart": "01/01/2027 19:13:58",
     "dateEnd": null,
-    "lastUpdate": "01/01/2027 21:42:05",
+    "lastUpdate": "01/02/2027 02:52:02",
     "postalCode": "45663",
     "city": "Recklinghausen",
     "district": null,
@@ -69,6 +69,24 @@
     "coordinates": "7.231325739517626,51.588503",
     "liveInfo": null,
     "isFixed": false,
+    "operatorName": "Westnetz GmbH"
+  },
+  {
+    "id": 6968518,
+    "operatorId": 132,
+    "type": 1,
+    "origin": 5,
+    "dateStart": "01/01/2027 22:13:59",
+    "dateEnd": null,
+    "lastUpdate": "01/01/2027 22:52:08",
+    "postalCode": "45770",
+    "city": "Marl",
+    "district": null,
+    "street": null,
+    "radius": null,
+    "coordinates": "7.115912238868274,51.659519",
+    "liveInfo": null,
+    "isFixed": true,
     "operatorName": "Westnetz GmbH"
   }
 ]
